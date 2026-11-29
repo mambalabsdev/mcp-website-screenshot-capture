@@ -98,7 +98,7 @@ Pay per event on Apify, billed to your Apify account. Prices in USD.
 
 | Event | Free plan | Bronze | Silver | Gold |
 |---|---|---|---|---|
-| `screenshot`, one page captured as a window sized image | $0.014 | $0.0133 | $0.0126 | $0.0119 |
+| `screenshot`, one page captured as a window sized image | $0.016 | $0.0152 | $0.0144 | $0.0136 |
 | `full-page-screenshot`, one page captured top to bottom, when Full page is on | $0.023 | $0.02185 | $0.0207 | $0.01955 |
 | `apify-actor-start`, per run start | $0.013 | $0.013 | $0.013 | $0.013 |
 
