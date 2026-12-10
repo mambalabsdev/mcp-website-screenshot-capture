@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-website-screenshot-capture"
+        "@mambalabsdev/mcp-website-screenshot-capture@1.0.5"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
