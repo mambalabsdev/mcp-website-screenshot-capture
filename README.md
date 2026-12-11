@@ -86,6 +86,7 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 | `wait_until` | string | no | When the page counts as loaded. load (default): the page and its images loaded. domcontentloaded: the HTML is parsed, faster. networkidle: no network traffic for 0.5 s, best for pages that load content late. |
 | `delay_ms` | number | no | Extra wait after the page loads and before the capture, 0 to 20000. Default 0. |
 | `scroll_to_bottom` | boolean | no | yes scrolls down the page before the capture so images that load on scroll appear, then returns to the top. Default no. |
+| `dismiss_cookie_banner` | boolean | no | yes clicks the site's accept button on a cookie consent banner (OneTrust, Cookiebot, Didomi, Quantcast, TrustArc, Usercentrics, and plain Accept or Agree buttons) before the capture, so the banner is not in the image. Default no. banner_dismissed says whether a banner was clicked away. |
 | `hide_selectors` | array | no | Elements to hide before the capture, for example a cookie banner or a chat widget: #cookie-banner, .chat-widget. |
 | `block_trackers` | boolean | no | yes (default) skips analytics, ad, and session replay scripts and video or audio files, which draw nothing you need in the image and make pages slower. no loads everything, so ads appear. |
 | `timeout_seconds` | number | no | Longest wait for one page to load, 10 to 120. Default 60. A page still loading at this point is captured as it stands and marked partial. |
