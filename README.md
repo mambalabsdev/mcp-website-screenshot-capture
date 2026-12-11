@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Website Screenshot Capture actor on Apify. Turn a list of URLs into screenshot links, one row per page.
 
+![Website Screenshot Capture output sample](docs/screenshots/website-screenshot-capture.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
