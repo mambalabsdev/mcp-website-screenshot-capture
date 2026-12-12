@@ -1,7 +1,7 @@
 {
   "name": "mamba-website-screenshot-capture",
   "displayName": "Website Screenshot Capture",
-  "version": "1.0.5",
+  "version": "1.0.7",
   "description": "MCP server for Website Screenshot Capture. Screenshot a list of URLs as PNG or JPEG, full page or window, with the final URL, status, and title per page. Runs on Apify.",
   "author": {
     "name": "Mamba Labs",
@@ -37,7 +37,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-website-screenshot-capture@1.0.5"
+        "@mambalabsdev/mcp-website-screenshot-capture@1.0.7"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
